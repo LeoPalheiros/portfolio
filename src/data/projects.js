@@ -1,0 +1,118 @@
+// Projetos. "repo": preencha com o link do GitHub de cada projeto (null esconde o botão "Ver o código").
+// As imagens são capturas de tela do site, salvas em public/images/projetos/.
+export const projects = [
+  {
+    id: 'clareira',
+    year: '2026',
+    kind: 'own',
+    name: 'Clareira',
+    image: '/images/projetos/clareira.jpg',
+    url: 'https://clareira-portal-wmkm.vercel.app',
+    repo: 'https://github.com/LeoPalheiros/clareira-portal',
+    stack: ['React', 'Vite', 'Tailwind CSS', 'Leaflet'],
+    tagline: { pt: 'Portal de sustentabilidade com mapa interativo', en: 'Sustainability portal with an interactive map' },
+    description: {
+      pt: 'Conceito fictício inspirado no setor de celulose. Um portal institucional com mapa de áreas preservadas, contadores animados, gráfico de carbono e metas para 2030, pensado como vitrine de visualização de dados e design de marca.',
+      en: 'A fictional concept inspired by the pulp industry. An institutional portal with a map of preserved areas, animated counters, a carbon chart and 2030 goals, built as a showcase for data visualization and brand design.',
+    },
+    highlights: {
+      pt: ['Mapa interativo com filtros por tipo e estado', 'Gráfico de carbono feito só com HTML e CSS', 'Camada de serviços pronta para integrar com um back-end', 'Acessibilidade: navegação por teclado e respeito a prefers-reduced-motion'],
+      en: ['Interactive map with filters by type and state', 'Carbon chart built with just HTML and CSS', 'Service layer ready to plug into a back end', 'Accessibility: keyboard navigation and prefers-reduced-motion support'],
+    },
+  },
+  {
+    id: 'forno-nobre',
+    year: '2026',
+    kind: 'own',
+    name: 'Forno Nobre',
+    image: '/images/projetos/forno-nobre.jpg',
+    url: 'https://pizzaria-app-nine.vercel.app',
+    repo: 'https://github.com/LeoPalheiros/pizzaria-app',
+    stack: ['React', 'Vite', 'Tailwind CSS', 'React Router'],
+    tagline: { pt: 'Pizzaria com carrinho e pedido pelo WhatsApp', en: 'Pizzeria with a cart and WhatsApp ordering' },
+    description: {
+      pt: 'Site completo de uma pizzaria: cardápio com filtro por categoria e busca, carrinho que continua salvo ao recarregar a página e checkout com validação, que gera o pedido pronto para enviar pelo WhatsApp.',
+      en: 'A complete pizzeria website: a menu with category filters and search, a cart that stays saved after reloading the page, and a validated checkout that builds the order ready to send through WhatsApp.',
+    },
+    highlights: {
+      pt: ['Estado global do carrinho com Context API e useReducer', 'Formulário com validação e máscara de telefone', 'Estados de carregamento e erro nas listas', 'Estrutura preparada para integrar com um back-end'],
+      en: ['Global cart state with Context API and useReducer', 'Form with validation and phone masking', 'Loading and error states on lists', 'Structure prepared to integrate with a back end'],
+    },
+  },
+  {
+    id: 'restaurante',
+    year: '2025',
+    kind: 'training',
+    name: { pt: 'Site de Restaurante', en: 'Restaurant Website' },
+    image: '/images/projetos/restaurante.jpg',
+    url: 'https://site-de-restaurante-eight.vercel.app',
+    repo: 'https://github.com/LeoPalheiros/site_de_restaurante',
+    stack: ['HTML', 'CSS'],
+    tagline: { pt: 'Identidade visual de um restaurante sofisticado', en: 'Visual identity for a refined restaurant' },
+    description: {
+      pt: 'Site em HTML e CSS que transmite a identidade de um restaurante sofisticado, com seções de início, sobre, eventos, cardápio (entradas, pratos, bebidas e sobremesas) e fale conosco.',
+      en: 'An HTML and CSS website that conveys the identity of a refined restaurant, with sections for home, about, events, menu (starters, mains, drinks and desserts) and contact.',
+    },
+    highlights: {
+      pt: ['Cores acolhedoras e tipografia elegante', 'Seções de eventos e cardápio completo', 'Formulário de contato e redes sociais'],
+      en: ['Warm colors and elegant typography', 'Events section and full menu', 'Contact form and social links'],
+    },
+  },
+  {
+    id: 'disney',
+    year: '2025',
+    kind: 'training',
+    name: 'Clone Disney+',
+    image: '/images/projetos/disney.jpg',
+    url: 'https://clone-disney-plus-pink-tau.vercel.app',
+    repo: 'https://github.com/LeoPalheiros/clone_DisneyPlus',
+    stack: ['Front-end', 'UI'],
+    tagline: { pt: 'Clone da interface da plataforma de streaming', en: 'Clone of the streaming platform interface' },
+    description: {
+      pt: 'Recriação da interface do Disney+, um exercício de fidelidade visual e responsividade a partir de um layout de referência.',
+      en: 'A recreation of the Disney+ interface, an exercise in visual fidelity and responsiveness from a reference layout.',
+    },
+    highlights: {
+      pt: ['Fidelidade visual ao layout de referência', 'Layout adaptado a diferentes telas'],
+      en: ['Visual fidelity to the reference layout', 'Layout adapted to different screens'],
+    },
+  },
+  {
+    id: 'contatos',
+    year: '2025',
+    kind: 'training',
+    name: { pt: 'Lista de Contatos', en: 'Contact List' },
+    image: '/images/projetos/contatos.jpg',
+    url: 'https://lista-de-contatos-three-rho.vercel.app',
+    repo: 'https://github.com/LeoPalheiros/Lista_de_contatos',
+    stack: ['React', 'TypeScript', 'JavaScript', 'HTML', 'Vite'],
+    tagline: { pt: 'Aplicação para gerenciar contatos', en: 'Application to manage contacts' },
+    description: {
+      pt: 'Aplicação web para gerenciamento de contatos: visualizar, editar, remover e favoritar, com pesquisa e filtros por categoria (todos, comuns, favoritos e para adicionar).',
+      en: 'A web app to manage contacts: view, edit, remove and favorite them, with search and category filters (all, regular, favorites and to add).',
+    },
+    highlights: {
+      pt: ['Componentes reutilizáveis em React', 'Tipagem estática com TypeScript', 'Pesquisa e filtros por categoria'],
+      en: ['Reusable React components', 'Static typing with TypeScript', 'Search and category filters'],
+    },
+  },
+  {
+    id: 'interstellar',
+    year: '2025',
+    kind: 'training',
+    name: 'Landing Page Interstellar',
+    image: '/images/projetos/interstellar.jpg',
+    url: 'https://landing-page-interstellar-seven.vercel.app',
+    repo: 'https://github.com/LeoPalheiros/landing_page_interstellar',
+    stack: ['HTML', 'SCSS', 'JavaScript'],
+    tagline: { pt: 'Landing page inspirada no filme Interstellar', en: 'Landing page inspired by the movie Interstellar' },
+    description: {
+      pt: 'Landing page inspirada no filme Interstellar, que une referências visuais e textuais para transmitir a estética e a temática do longa, buscando uma experiência imersiva para quem visita.',
+      en: 'A landing page inspired by the movie Interstellar, mixing visual and textual references to convey the film’s aesthetic and theme, aiming for an immersive experience.',
+    },
+    highlights: {
+      pt: ['Estilos modulares e organizados com SCSS', 'Interatividade e dinamismo com JavaScript', 'Foco em experiência imersiva'],
+      en: ['Modular, organized styles with SCSS', 'Interactivity and dynamism with JavaScript', 'Focus on an immersive experience'],
+    },
+  },
+]

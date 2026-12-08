@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0806" />
+    <title>Leonardo Palheiros | Desenvolvedor Front-end Freelancer</title>
+    <meta
+      name="description"
+      content="Portfólio de Leonardo Palheiros, desenvolvedor front-end. Sites, landing pages e interfaces em React e TypeScript. Disponível para freelance."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Leonardo Palheiros | Desenvolvedor Front-end Freelancer" />
+    <meta property="og:description" content="Sites, landing pages e interfaces em React e TypeScript. Veja os projetos e fale comigo." />
+    <!-- Depois do deploy, troque pelo endereço completo: https://SEU-SITE.vercel.app/images/og.jpg -->
+    <meta property="og:image" content="/images/og.jpg" />
+
+    <!-- Aplica tema e idioma salvos antes da página aparecer (evita "piscar") -->
+    <script>
+      try {
+        var t = localStorage.getItem('lp:theme')
+        var l = localStorage.getItem('lp:lang')
+        if (t === 'light') document.documentElement.setAttribute('data-theme', 'light')
+        if (l === 'en') document.documentElement.lang = 'en'
+      } catch (e) {}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Leonardo Palheiros Landim",
+        "jobTitle": "Front-end Developer",
+        "email": "mailto:leonardopalheiros@hotmail.com",
+        "sameAs": ["https://github.com/LeoPalheiros", "https://www.linkedin.com/in/leonardo-palheiros/"]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
