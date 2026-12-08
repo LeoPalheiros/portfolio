@@ -1,13 +1,11 @@
-# Leonardo Palheiros — Portfólio
+# Leonardo Palheiros Landim — Portfólio
 
 Portfólio de desenvolvedor front-end com estética de fantasia medieval sombria: tema escuro (padrão) e claro, português e inglês, totalmente responsivo.
 
-**Site:** https://SEU-LINK.vercel.app
+**Site:** https://portfolio-leonardo-palheiros.vercel.app/
 
-<!-- Depois de salvar as capturas em docs/, apague esta linha e a última deste bloco:
-![Abertura](docs/home.png)
-![Projetos](docs/projetos.png)
--->
+![Abertura do portfólio](docs/home.png)
+![Seção de projetos](docs/projetos.png)
 
 ## O que tem
 
@@ -26,7 +24,7 @@ Portfólio de desenvolvedor front-end com estética de fantasia medieval sombria
 - [React](https://react.dev/) + [Vite](https://vite.dev/)
 - [Tailwind CSS](https://tailwindcss.com/) v4
 - [Lucide](https://lucide.dev/) (ícones)
-- Fontes: Cinzel Decorative, Cinzel, EB Garamond e Pinyon Script
+- Fontes: Cinzel, EB Garamond e Pinyon Script
 - Publicado na [Vercel](https://vercel.com/)
 
 ## Como rodar
@@ -34,8 +32,8 @@ Portfólio de desenvolvedor front-end com estética de fantasia medieval sombria
 Requisitos: Node.js 20.19+ ou 22.12+.
 
 ```bash
-git clone https://github.com/LeoPalheiros/portfolio.git
-cd portfolio
+git clone https://github.com/LeoPalheiros/portfolio-leonardo-palheiros.git
+cd portfolio-leonardo-palheiros
 npm install
 npm run dev
 ```

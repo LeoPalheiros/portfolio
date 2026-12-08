@@ -28,7 +28,9 @@ export default function Header() {
       <Container className="flex h-[4.5rem] items-center justify-between gap-4">
         <a href="#topo" aria-label={t('a11y.home')} className="flex items-center gap-3" onClick={() => setOpen(false)}>
           <Seal className="h-11 w-11" />
-          <span className="hidden font-display text-lg font-bold tracking-wide whitespace-nowrap text-tinta sm:block xl:hidden 2xl:block">Leonardo Palheiros</span>
+          <span className="hidden font-display text-lg font-bold tracking-wide whitespace-nowrap text-tinta sm:block xl:hidden 2xl:block">
+            {profile.name}
+          </span>
         </a>
 
         <nav aria-label={t('a11y.mainNav')} className="hidden items-center gap-7 xl:flex">

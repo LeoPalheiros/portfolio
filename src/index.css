@@ -35,7 +35,7 @@
 }
 
 @theme inline {
-  --font-display: "Cinzel Decorative", "Cinzel", Georgia, serif;
+  --font-display: "Cinzel", Georgia, serif;
   --font-titulo: "Cinzel", Georgia, serif;
   --font-corpo: "EB Garamond", Georgia, serif;
   --font-script: "Pinyon Script", "Brush Script MT", cursive;

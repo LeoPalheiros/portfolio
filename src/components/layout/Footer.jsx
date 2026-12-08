@@ -14,7 +14,7 @@ export default function Footer() {
       <Container className="py-14">
         <div className="flex flex-col items-center text-center">
           <Seal className="h-16 w-16" />
-          <p className="mt-4 font-script text-3xl text-ouro-claro">Leonardo Palheiros</p>
+          <p className="mt-4 font-script text-3xl text-ouro-claro sm:text-4xl">{profile.fullName}</p>
           <Flourish className="mt-4" />
 
           <nav aria-label={t('a11y.footerNav')} className="mt-8 flex flex-wrap justify-center gap-x-8 gap-y-3">
@@ -37,7 +37,7 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-borda pt-6 text-sm text-suave md:flex-row">
           <p>
-            © {new Date().getFullYear()} Leonardo Palheiros. {t('footer.rights')}
+            © {new Date().getFullYear()} {profile.fullName}. {t('footer.rights')}
           </p>
           <p className="italic">{t('footer.line')}</p>
           <a href="#topo" className="inline-flex items-center gap-2 font-titulo text-xs font-semibold tracking-[0.14em] uppercase hover:text-ouro-claro">
