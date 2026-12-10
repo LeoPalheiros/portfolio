@@ -56,8 +56,8 @@ export const journey = [
     place: { pt: 'Projetos autorais e freelance', en: 'Original projects and freelance' },
     title: { pt: 'Forjando o próprio caminho', en: 'Forging my own path' },
     text: {
-      pt: 'Desenvolvo o site de uma marca de pipocas gourmet, com catálogo e pedidos via WhatsApp, e crio dois projetos autorais: Forno Nobre e Clareira. Hoje atendo como freelancer.',
-      en: 'I build the website for a gourmet popcorn brand, with a catalog and WhatsApp orders, and create two original projects: Forno Nobre and Clareira. Today I work as a freelancer.',
+      pt: 'Desenvolvo projetos autorais para aplicar tudo o que aprendi: Valeria Gourmet (catálogo de pipocas gourmet com pedidos via WhatsApp), Forno Nobre e Clareira. Hoje atendo como freelancer.',
+      en: 'I build original projects to put everything I learned into practice: Valeria Gourmet (a gourmet popcorn catalog with WhatsApp orders), Forno Nobre and Clareira. Today I work as a freelancer.',
     },
   },
 ]
